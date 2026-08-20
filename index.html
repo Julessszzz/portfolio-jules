@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jules — Diseño Gráfico & Creatividad con IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,450;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14171f; --ink-2:#1b1f29;
+    --paper:#eee9e0; --paper-dim:#b7b0a2;
+    --sage:#7fa38f; --sage-dim:#5c7d6c;
+    --ochre:#d4a24c;
+    --line: rgba(238,233,224,0.1);
+    --line-strong: rgba(238,233,224,0.22);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{ background:var(--ink); color:var(--paper); font-family:'Inter', sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:1100px; margin:0 auto; padding:0 28px; }
+  header{ padding:88px 0 56px; border-bottom:1px solid var(--line); }
+  .eyebrow{ font-size:0.75rem; color:var(--sage); text-transform:uppercase; letter-spacing:0.14em; margin-bottom:20px; }
+  h1{ font-family:'Fraunces', serif; font-weight:450; font-size:clamp(2rem, 4.6vw, 3.2rem); line-height:1.08; max-width:780px; }
+  h1 em{ font-style:italic; color:var(--sage); font-weight:300; }
+  .sub{ margin-top:18px; max-width:600px; color:var(--paper-dim); font-size:1rem; }
+
+  section{ padding:64px 0; border-bottom:1px solid var(--line); }
+  .section-tag{ font-size:0.72rem; color:var(--sage); text-transform:uppercase; letter-spacing:0.14em; margin-bottom:8px; }
+  h2{ font-family:'Fraunces', serif; font-weight:450; font-size:clamp(1.5rem, 3vw, 2rem); margin-bottom:36px; }
+
+  .grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  @media (max-width:720px){ .grid{ grid-template-columns:1fr; } }
+
+  .card{ background:var(--ink-2); border:1px solid var(--line-strong); border-radius:10px; overflow:hidden; }
+  .card img{ width:100%; display:block; aspect-ratio:1/1; object-fit:cover; }
+  .card .meta{ padding:16px 18px 18px; }
+  .card .line{ font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--paper-dim); display:flex; gap:8px; margin-top:6px; flex-wrap:wrap; }
+  .card .tool{ color:var(--ochre); }
+  .card .role{ color:var(--sage); }
+
+  footer{ padding:48px 0 64px; font-size:0.78rem; color:var(--paper-dim); }
+  footer a{ color:var(--sage); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Diseño Gráfico & Creatividad con IA</div>
+    <h1>Piezas de campaña <em>diseñadas y producidas con herramientas de IA</em>, para marcas reales.</h1>
+    <p class="sub">Cada pieza combina dirección de arte, prompting y composición/tipografía final. Agrupadas por marca.</p>
+  </div>
+</header>
+
+<section id="onebyone">
+  <div class="wrap">
+    <div class="section-tag">Marca</div>
+    <h2>OnebyOne Beauty</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="assets/onebyone/05-zero-pores-product.png" alt="Zero Pores primer product ad">
+        <div class="meta">
+          <div>Zero Pores — anuncio de producto</div>
+          <div class="line"><span class="tool">Higgsfield</span> · fotografía de producto generada · <span class="role">Canva</span> · tipografía y layout final</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/01-shop-banner.png" alt="OneByOne shop banner">
+        <div class="meta">
+          <div>Banner "SHOP" — home / anuncio</div>
+          <div class="line"><span class="tool">Higgsfield / Midjourney / GPT Image</span> · foto base · <span class="role">Canva</span> · texto y composición</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/02-brillo-banner.png" alt="Brillo banner variant">
+        <div class="meta">
+          <div>Banner "BRILLO" — variante de campaña</div>
+          <div class="line"><span class="tool">Higgsfield / Midjourney / GPT Image</span> · foto base · <span class="role">Canva</span> · texto y composición</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/03-tote-bag-ad.png" alt="Tote bag ad">
+        <div class="meta">
+          <div>"Recupera tu brillo facial" — anuncio</div>
+          <div class="line"><span class="tool">Higgsfield / Midjourney / GPT Image</span> · foto base · <span class="role">Canva</span> · texto y composición</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/04-poolside-lifestyle.png" alt="Poolside lifestyle model">
+        <div class="meta">
+          <div>Lifestyle alberca — modelo</div>
+          <div class="line"><span class="tool">Higgsfield</span> · escena e imagen generadas completas</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/06-tote-closeup-poolside.png" alt="Tote bag closeup poolside">
+        <div class="meta">
+          <div>Detalle bolsa junto a alberca</div>
+          <div class="line"><span class="tool">Higgsfield</span> · escena e imagen generadas completas</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/07-beach-flatlay.png" alt="Beach flatlay product shot">
+        <div class="meta">
+          <div>Flat lay de playa — producto + props</div>
+          <div class="line"><span class="tool">Midjourney / GPT Image</span> · composición generada completa</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/08-peel-mask-ad.png" alt="Peel mask reveal ad">
+        <div class="meta">
+          <div>"Descubre tu nueva piel" — anuncio</div>
+          <div class="line"><span class="tool">Higgsfield / Midjourney / GPT Image</span> · foto base · <span class="role">Canva</span> · texto y composición</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/onebyone/09-floating-tube-ad.png" alt="Floating tube dark background ad">
+        <div class="meta">
+          <div>"Recupera el brillo de tu rostro" — anuncio</div>
+          <div class="line"><span class="tool">Higgsfield</span> · fotografía de producto generada · <span class="role">Canva</span> · texto y composición</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="yourshirttalks">
+  <div class="wrap">
+    <div class="section-tag">Marca</div>
+    <h2>YourShirtTalks</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="assets/yourshirttalks/orchids-tee-lifestyle.png" alt="Orchids tee lifestyle model in garden">
+        <div class="meta">
+          <div>"Orchids" tee — lifestyle en jardín</div>
+          <div class="line"><span class="tool">Higgsfield</span> · escena/modelo generados · gráfico de playera diseñado por separado</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Jules — Ecommerce Builder & Growth · <a href="mailto:julianrivera1251@gmail.com">julianrivera1251@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
